@@ -1,0 +1,25 @@
+{
+  "name": "@paulislava/content-diff",
+  "version": "1.0.19",
+  "description": "Content diff service client",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "typings": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "test": "tsc && node dist/test.js",
+    "build": "tsc",
+    "generate-types": "scripts/generate.sh",
+    "generate-types:local": "scripts/generate.sh http://localhost:5001/schema.json"
+  },
+  "author": "Pavel Kondratov <p-kondratov@mail.ru>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "22.9.0",
+    "swagger-typescript-api": "13.2.7",
+    "typescript": "^5.6.3"
+  },
+  "sideEffects": false
+}

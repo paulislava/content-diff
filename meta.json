@@ -1,0 +1,25 @@
+{
+    "application": {
+        "description": "Пакет с клиентом сервиса content-diff",
+        "frontendType": "other",
+        "engines": {
+            "node": "20.18.0"
+        }
+    },
+    "members": {
+        "releasers": ["pokondratov@sberbank.ru"],
+        "contributors": ["pokondratov@sberbank.ru"],
+        "qaEngineers": ["pokondratov@sberbank.ru"]
+    },
+    "ci": {
+        "jobs": {
+            "canary": {
+                "enabled": true
+            },
+            "eslint-config-lint": {
+                "enabled": false
+            }
+        },
+        "kits": ["publish"]
+    }
+}
